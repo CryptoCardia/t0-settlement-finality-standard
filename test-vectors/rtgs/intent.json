@@ -1,0 +1,14 @@
+{
+  "id": "intent_rtgs_001",
+  "type": "RTGS_PAYMENT",
+  "parameters": {
+    "rail": "RTGS",
+    "amount": "2500.00",
+    "currency": "USD",
+    "sender_account_id": "acct_sender_001",
+    "recipient_account_id": "acct_recipient_009",
+    "recipient_routing": "021000021",
+    "idempotency_key": "idem_rtgs_001"
+  },
+  "created_at": "2026-02-23T00:00:00Z"
+}

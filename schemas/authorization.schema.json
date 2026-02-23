@@ -1,0 +1,48 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "T0S Authorization Object",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "intent_hash",
+    "aud",
+    "ttl",
+    "nonce",
+    "sig"
+  ],
+  "properties": {
+    "intent_hash": {
+      "type": "string",
+      "minLength": 16
+    },
+    "aud": {
+      "type": "string"
+    },
+    "ttl": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "nonce": {
+      "type": [
+        "integer",
+        "string"
+      ]
+    },
+    "idempotency_key": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "exec_hash": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "sig": {
+      "type": "string",
+      "minLength": 16
+    }
+  }
+}

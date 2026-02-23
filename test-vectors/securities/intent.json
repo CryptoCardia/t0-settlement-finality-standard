@@ -1,0 +1,14 @@
+{
+  "id": "intent_sec_001",
+  "type": "SECURITIES_TRANSFER",
+  "parameters": {
+    "security_id": "ISIN:US0000000001",
+    "venue": "VENUE:EXAMPLE",
+    "quantity": "100",
+    "buyer": "LEI:EXAMPLEBUYER",
+    "seller": "LEI:EXAMPLESELLER",
+    "jurisdiction": "US",
+    "idempotency_key": "idem_sec_001"
+  },
+  "created_at": "2026-02-23T00:00:00Z"
+}
